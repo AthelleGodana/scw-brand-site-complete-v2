@@ -1,0 +1,85 @@
+.loyalty-header {
+  background: linear-gradient(135deg, var(--bg) 0%, var(--bg2) 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.loyalty-status {
+  background-color: var(--bg3);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.tier-badge {
+  display: inline-block;
+}
+
+.stat-box {
+  background-color: var(--bg2);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.loyalty-tiers {
+  background-color: var(--bg);
+}
+
+.tier-card {
+  background-color: var(--bg3);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.tier-card.active {
+  border-color: var(--red);
+  transform: scale(1.02);
+}
+
+.tier-header {
+  padding: 1.5rem;
+  border-top: 4px solid;
+  background-color: var(--bg4);
+}
+
+.tier-benefits {
+  background-color: var(--bg3);
+}
+
+.tier-active {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.how-it-works {
+  background-color: var(--bg3);
+  border-top: 1px solid var(--border);
+}
+
+.step-box {
+  background-color: var(--bg2);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.step-number {
+  font-size: 2.5rem;
+  color: var(--red);
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .loyalty-header {
+    padding: 3rem 1rem !important;
+  }
+
+  .tier-card.active {
+    transform: scale(1);
+  }
+}

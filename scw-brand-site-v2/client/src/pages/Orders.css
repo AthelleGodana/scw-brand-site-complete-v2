@@ -1,0 +1,60 @@
+.orders-page {
+  background-color: var(--bg);
+  min-height: 100vh;
+}
+
+.order-card {
+  background-color: var(--bg3);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  border-color: var(--red);
+}
+
+.order-header {
+  background-color: var(--bg4);
+}
+
+.order-items {
+  background-color: var(--bg3);
+}
+
+.order-item {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.order-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.order-shipping {
+  background-color: var(--bg4);
+}
+
+.badge {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .order-header .row {
+    flex-direction: column;
+  }
+
+  .col-md-6 {
+    width: 100%;
+  }
+
+  .text-md-end {
+    text-align: left !important;
+    margin-top: 1rem;
+  }
+}

@@ -1,0 +1,27 @@
+.scw-footer {
+  background-color: var(--bg2);
+  border-top: 1px solid var(--border);
+  margin-top: 6rem;
+  padding: 3rem 0;
+}
+
+.scw-footer a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.scw-footer a:hover {
+  color: var(--red);
+}
+
+.scw-footer .social-links a {
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.scw-footer h6 {
+  letter-spacing: 0.1em;
+}

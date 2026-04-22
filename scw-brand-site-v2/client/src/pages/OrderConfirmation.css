@@ -1,0 +1,375 @@
+.confirmation-container {
+  background-color: var(--bg);
+  min-height: 100vh;
+  padding: 2rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirmation-card {
+  background-color: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  max-width: 700px;
+  width: 100%;
+  margin: 0 1rem;
+  overflow: hidden;
+}
+
+.confirmation-header {
+  background: linear-gradient(135deg, var(--red) 0%, #c71a10 100%);
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.success-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.confirmation-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+}
+
+.confirmation-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.confirmation-content {
+  padding: 2rem;
+}
+
+.order-details {
+  background-color: var(--bg4);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row .label {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.detail-row .value {
+  color: var(--text);
+  font-weight: bold;
+}
+
+.badge {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+}
+
+.bg-warning {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.bg-success {
+  background-color: #28a745;
+  color: white;
+}
+
+.bg-info {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.bg-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.bg-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.order-items-section {
+  margin-bottom: 2rem;
+}
+
+.order-items-section h3 {
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.items-list {
+  background-color: var(--bg4);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.item-row:last-child {
+  border-bottom: none;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  margin: 0;
+  color: var(--text);
+  font-weight: bold;
+}
+
+.item-qty {
+  margin: 0.25rem 0 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.item-price {
+  text-align: right;
+}
+
+.item-price p {
+  margin: 0;
+  color: var(--red);
+  font-weight: bold;
+}
+
+.address-section {
+  margin-bottom: 2rem;
+}
+
+.address-section h3 {
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.address-box {
+  background-color: var(--bg4);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--red);
+}
+
+.address-box p {
+  margin: 0.5rem 0;
+  color: var(--text);
+}
+
+.address-box p:first-child {
+  margin-top: 0;
+}
+
+.address-box p:last-child {
+  margin-bottom: 0;
+}
+
+.order-summary {
+  background-color: var(--bg4);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.summary-row.discount span:last-child {
+  color: #28a745;
+}
+
+.summary-row.total {
+  font-size: 1.25rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--border);
+  margin-top: 1rem;
+}
+
+.summary-row.total span:last-child {
+  color: var(--red);
+}
+
+.mpesa-receipt {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.mpesa-receipt h4 {
+  margin-top: 0;
+  color: #155724;
+}
+
+.mpesa-receipt p {
+  margin: 0.5rem 0;
+}
+
+.bank-details {
+  background-color: #cfe2ff;
+  border: 1px solid #b6d4fe;
+  color: #084298;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.bank-details h4 {
+  margin-top: 0;
+  color: #084298;
+}
+
+.bank-info {
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.bank-info p {
+  margin: 0.5rem 0;
+  font-family: 'Courier New', monospace;
+}
+
+.email-notification {
+  background-color: var(--bg4);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.email-notification p {
+  margin: 0.25rem 0;
+}
+
+.text-muted {
+  color: var(--muted);
+}
+
+.text-muted.small {
+  font-size: 0.85rem;
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 150px;
+}
+
+.btn-primary {
+  background-color: var(--red);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #c71a10;
+  transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+  background-color: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--bg4);
+  border-color: var(--red);
+  color: var(--red);
+}
+
+@media (max-width: 768px) {
+  .confirmation-header {
+    padding: 2rem 1rem;
+  }
+
+  .confirmation-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .confirmation-content {
+    padding: 1.5rem;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+  }
+
+  .confirmation-actions .btn {
+    width: 100%;
+  }
+}
